@@ -1,0 +1,118 @@
+{
+  "project_info": {
+    "project_number": "53816115547",
+    "project_id": "nukleus-assistant-app",
+    "storage_bucket": "nukleus-assistant-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:53816115547:android:fd38ea93baacc41c9e1a7e",
+        "android_client_info": {
+          "package_name": "com.mycompany.CounterApp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "53816115547-5m1qqj86ijras9lca9mbe42prbc50hvv.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBIQ3lBspOwPCMUlIUDv4cs6EAK783PKoY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "53816115547-5m1qqj86ijras9lca9mbe42prbc50hvv.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "53816115547-7it00a1cv30f3l4j1kfmocdc1um80c80.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.nukleus.assistant"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:53816115547:android:6c366c33b6fd3a289e1a7e",
+        "android_client_info": {
+          "package_name": "com.nukleus.assistant"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "53816115547-5m1qqj86ijras9lca9mbe42prbc50hvv.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBIQ3lBspOwPCMUlIUDv4cs6EAK783PKoY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "53816115547-5m1qqj86ijras9lca9mbe42prbc50hvv.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "53816115547-7it00a1cv30f3l4j1kfmocdc1um80c80.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.nukleus.assistant"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:53816115547:android:a48c51f60c6177019e1a7e",
+        "android_client_info": {
+          "package_name": "com.nukleus.meetings"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "53816115547-5m1qqj86ijras9lca9mbe42prbc50hvv.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBIQ3lBspOwPCMUlIUDv4cs6EAK783PKoY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "53816115547-5m1qqj86ijras9lca9mbe42prbc50hvv.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "53816115547-7it00a1cv30f3l4j1kfmocdc1um80c80.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.nukleus.assistant"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
